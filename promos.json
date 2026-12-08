@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T20:22:58Z",
-  "last_updated_display": "7 de diciembre de 2026",
+  "last_updated": "2026-12-08T19:12:17Z",
+  "last_updated_display": "8 de diciembre de 2026",
   "platforms": [
     {
       "id": "max",
@@ -128,7 +128,7 @@
       "logo": "https://cdn.simpleicons.org/applemusic/fa243c",
       "logo_bg": "#000",
       "active": true,
-      "promo_label": "3 meses gratis",
+      "promo_label": "3 meses gratis",
       "error": false
     },
     {
