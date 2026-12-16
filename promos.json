@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T02:43:21Z",
+  "last_updated": "2026-12-16T17:41:16Z",
   "last_updated_display": "16 de diciembre de 2026",
   "platforms": [
     {
@@ -191,9 +191,9 @@
       "cta_url": "https://www.deezer.com/es/offers/premium",
       "logo": "https://cdn.simpleicons.org/deezer",
       "logo_bg": "#fff",
-      "active": true,
-      "promo_label": "Prueba gratuita disponible",
-      "error": false
+      "active": false,
+      "promo_label": null,
+      "error": true
     },
     {
       "id": "soundcloud",
