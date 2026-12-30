@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T15:31:10Z",
-  "last_updated_display": "29 de diciembre de 2026",
+  "last_updated": "2026-12-30T14:48:27Z",
+  "last_updated_display": "30 de diciembre de 2026",
   "platforms": [
     {
       "id": "max",
@@ -44,8 +44,8 @@
       "cta_url": "https://www.skyshowtime.com/es/upgrade",
       "logo": "https://cdn.simpleicons.org/skyshowtime",
       "logo_bg": "#0b0c10",
-      "active": false,
-      "promo_label": null,
+      "active": true,
+      "promo_label": "Prueba gratuita disponible",
       "error": false
     },
     {
